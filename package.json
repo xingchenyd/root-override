@@ -1,0 +1,17 @@
+{
+  "name": "root-override",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "权限争夺战 · ROOT OVERRIDE",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.js",
+    "verify": "node tools/verify.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0"
+  }
+}

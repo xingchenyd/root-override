@@ -1,0 +1,360 @@
+{
+  "version": "1.1.0",
+  "date": "2026/12/12 12:56:00",
+  "seed": 1754916386,
+  "difficulty": 0,
+  "score": {
+    "rewrites": 7,
+    "counters": 7,
+    "perfect": 4,
+    "hits": 18,
+    "models": 7,
+    "locks": 2,
+    "chains": 2,
+    "reads": 1
+  },
+  "phase": 3,
+  "perks": [
+    "cache",
+    "amp"
+  ],
+  "end": true,
+  "ending": 1,
+  "t": 108.32500000003228,
+  "history": [
+    {
+      "n": 1,
+      "t": 8.000000000000187,
+      "phase": 1,
+      "plan": {
+        "trigger": "bar",
+        "effect": "burn",
+        "tactic": "track"
+      },
+      "input": {
+        "stats": {
+          "edge": 0,
+          "still": 0.03,
+          "core": 0.17,
+          "dash": 0,
+          "trace": 0.97,
+          "bar": 0
+        },
+        "phase": 1,
+        "memory": {},
+        "previous": null,
+        "first": true,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 920,
+      "reason": "初始协议 · 生命线测试",
+      "original": "玩家 · 穿过生命线 → 生命削减",
+      "events": [
+        "冲锋已锁定",
+        "玩家受损",
+        "反噬命中",
+        "玩家受损",
+        "反噬命中"
+      ],
+      "edit": 0,
+      "edited": "双方 · 穿过生命线 → 生命削减",
+      "locked": true,
+      "at": 9.508333333333434,
+      "counters": 2
+    },
+    {
+      "n": 2,
+      "t": 31.016666666665547,
+      "phase": 1,
+      "plan": {
+        "trigger": "still",
+        "effect": "slow",
+        "tactic": "track"
+      },
+      "input": {
+        "stats": {
+          "edge": 0,
+          "still": 0.69,
+          "core": 0,
+          "dash": 0,
+          "trace": 0.31,
+          "bar": 0
+        },
+        "phase": 1,
+        "memory": {
+          "bar": -2
+        },
+        "previous": "bar",
+        "first": false,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 886,
+      "reason": "静止 69%",
+      "original": "玩家 · 原地停留 → 重力过载",
+      "events": [
+        "冲锋已锁定"
+      ],
+      "edit": 0,
+      "edited": "双方 · 原地停留 → 重力过载",
+      "locked": true,
+      "at": 32.4999999999988
+    },
+    {
+      "n": 3,
+      "t": 39.89999999999838,
+      "phase": 2,
+      "plan": {
+        "trigger": "trace",
+        "effect": "slow",
+        "tactic": "track"
+      },
+      "input": {
+        "stats": {
+          "edge": 0,
+          "still": 0.05,
+          "core": 0,
+          "dash": 0,
+          "trace": 0.95,
+          "bar": 1
+        },
+        "phase": 2,
+        "memory": {
+          "bar": -2
+        },
+        "previous": null,
+        "first": false,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 1077,
+      "reason": "高速移动 95%",
+      "original": "玩家 · 触碰残轨 → 重力过载",
+      "events": [
+        "玩家受损",
+        "冲锋已锁定",
+        "锁定 +6s",
+        "反噬命中",
+        "连锁 · 锁定时冲刺后 3.5 秒内反噬，恢复 1 点生命。",
+        "玩家受损",
+        "玩家受损"
+      ],
+      "edit": 0,
+      "edited": "双方 · 触碰残轨 → 重力过载",
+      "locked": true,
+      "at": 41.42499999999829,
+      "counters": 1,
+      "link": {
+        "event": "dodge",
+        "effect": "mend",
+        "at": 41.466666666664956,
+        "hit": 43.5833333333315,
+        "text": "锁定时冲刺后 3.5 秒内反噬，恢复 1 点生命。"
+      }
+    },
+    {
+      "n": 4,
+      "t": 68.90833333333424,
+      "phase": 2,
+      "plan": {
+        "trigger": "edge",
+        "effect": "burn",
+        "tactic": "fan"
+      },
+      "input": {
+        "stats": {
+          "edge": 0.09,
+          "still": 0.03,
+          "core": 0,
+          "dash": 0,
+          "trace": 0.97,
+          "bar": 0
+        },
+        "phase": 2,
+        "memory": {
+          "bar": -2,
+          "trace": 1
+        },
+        "previous": "trace",
+        "first": false,
+        "mind": {
+          "trap": "trace",
+          "lostTactic": "track",
+          "prior": 3,
+          "immediate": true,
+          "before": 0.95,
+          "now": 0.97,
+          "line": "「还在铺路？我先用弹幕探路。」",
+          "note": "#3 锁定改写后反噬，高速移动再现（95% → 97%），先弹幕后冲锋"
+        }
+      },
+      "source": "Qwen",
+      "ms": 870,
+      "reason": "贴边 9%",
+      "original": "玩家 · 踏入外圈 → 生命削减",
+      "events": [
+        "#3 锁定改写后反噬，高速移动再现（95% → 97%），先弹幕后冲锋",
+        "冲锋已锁定",
+        "锁定 +6s",
+        "玩家受损",
+        "反噬命中",
+        "连锁 · 锁定时冲刺后 3.5 秒内反噬，恢复 1 点生命。",
+        "玩家受损"
+      ],
+      "edit": 0,
+      "edited": "双方 · 踏入外圈 → 生命削减",
+      "locked": true,
+      "at": 72.10833333333679,
+      "counters": 1,
+      "link": {
+        "event": "dodge",
+        "effect": "mend",
+        "at": 72.15000000000349,
+        "hit": 74.30833333333854,
+        "text": "锁定时冲刺后 3.5 秒内反噬，恢复 1 点生命。"
+      }
+    },
+    {
+      "n": 5,
+      "t": 87.99166666668276,
+      "phase": 3,
+      "plan": {
+        "trigger": "trace",
+        "effect": "burn",
+        "tactic": "nova"
+      },
+      "input": {
+        "stats": {
+          "edge": 0,
+          "still": 0.05,
+          "core": 0.27,
+          "dash": 1,
+          "trace": 0.95,
+          "bar": 0
+        },
+        "phase": 3,
+        "memory": {
+          "bar": -2,
+          "trace": 1,
+          "edge": 0
+        },
+        "previous": null,
+        "first": false,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 853,
+      "reason": "高速移动 95%",
+      "original": "玩家 · 触碰残轨 → 生命削减",
+      "events": [
+        "自由改写",
+        "反噬命中"
+      ],
+      "edit": 2,
+      "edited": "管理员 · 发射弹幕 → 生命削减",
+      "locked": false,
+      "at": 87.99166666668276,
+      "counters": 1
+    },
+    {
+      "n": 6,
+      "t": 97.20000000002342,
+      "phase": 3,
+      "plan": {
+        "trigger": "dash",
+        "effect": "bolt",
+        "tactic": "nova"
+      },
+      "input": {
+        "stats": {
+          "edge": 0.24,
+          "still": 0.01,
+          "core": 0.36,
+          "dash": 2,
+          "trace": 0.99,
+          "bar": 3
+        },
+        "phase": 3,
+        "memory": {
+          "bar": -2,
+          "trace": -1,
+          "edge": 0
+        },
+        "previous": "trace",
+        "first": false,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 1044,
+      "reason": "冲刺 2 次",
+      "original": "玩家 · 冲刺结束 → 延迟雷击",
+      "events": [
+        "自由改写",
+        "反噬命中"
+      ],
+      "edit": 2,
+      "edited": "管理员 · 发射弹幕 → 延迟雷击",
+      "locked": false,
+      "at": 97.20000000002342,
+      "counters": 1
+    },
+    {
+      "n": 7,
+      "t": 107.12500000003132,
+      "phase": 3,
+      "plan": {
+        "trigger": "bar",
+        "effect": "burn",
+        "tactic": "track"
+      },
+      "input": {
+        "stats": {
+          "edge": 0.47,
+          "still": 0.01,
+          "core": 0.3,
+          "dash": 3,
+          "trace": 0.97,
+          "bar": 3
+        },
+        "phase": 3,
+        "memory": {
+          "bar": -2,
+          "trace": -1,
+          "edge": 0,
+          "dash": -2
+        },
+        "previous": "dash",
+        "first": false,
+        "mind": null
+      },
+      "source": "Qwen",
+      "ms": 878,
+      "reason": "穿越中线 3 次",
+      "original": "玩家 · 穿过生命线 → 生命削减",
+      "events": [
+        "自由改写",
+        "反噬命中"
+      ],
+      "edit": 2,
+      "edited": "管理员 · 发射弹幕 → 生命削减",
+      "locked": false,
+      "at": 107.141666666698,
+      "counters": 1
+    }
+  ],
+  "meta": [
+    {
+      "t": 32.64166666666546,
+      "msg": "写入副条款 · 锁定时冲刺后 3.5 秒内反噬，恢复 1 点生命。"
+    },
+    {
+      "t": 88.74166666668336,
+      "msg": "管理员与历史进程重叠，悖论 −25"
+    },
+    {
+      "t": 103.91666666669543,
+      "msg": "管理员与历史进程重叠，悖论 −25"
+    }
+  ]
+}

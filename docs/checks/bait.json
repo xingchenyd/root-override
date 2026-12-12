@@ -1,0 +1,66 @@
+{
+  "difficulty": "漫游",
+  "firstSeed": 1,
+  "lastSeed": 40,
+  "model": false,
+  "rim": {
+    "runs": 40,
+    "issued": 165,
+    "runsWithRead": 37,
+    "runsWithWallRead": 37,
+    "reads": 53,
+    "changedTriggerOrTactic": 47,
+    "volleyBeforeCharge": 53,
+    "interrupted": 0,
+    "firstExample": {
+      "seed": 1,
+      "at": 51.68,
+      "n": 3,
+      "prior": 2,
+      "trap": "edge",
+      "before": 1,
+      "now": 0.94,
+      "without": {
+        "trigger": "edge",
+        "effect": "bolt",
+        "tactic": "fan"
+      },
+      "actual": {
+        "trigger": "bar",
+        "effect": "bolt",
+        "tactic": "track"
+      },
+      "firstAction": "burst"
+    }
+  },
+  "mixed": {
+    "runs": 40,
+    "issued": 191,
+    "runsWithRead": 22,
+    "runsWithWallRead": 0,
+    "reads": 24,
+    "changedTriggerOrTactic": 15,
+    "volleyBeforeCharge": 23,
+    "interrupted": 1,
+    "firstExample": {
+      "seed": 3,
+      "at": 104.55,
+      "n": 5,
+      "prior": 4,
+      "trap": "trace",
+      "before": 0.85,
+      "now": 0.93,
+      "without": {
+        "trigger": "edge",
+        "effect": "burn",
+        "tactic": "fan"
+      },
+      "actual": {
+        "trigger": "edge",
+        "effect": "burn",
+        "tactic": "nova"
+      },
+      "firstAction": "burst"
+    }
+  }
+}

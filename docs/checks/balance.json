@@ -1,0 +1,2030 @@
+[
+  {
+    "difficulty": 0,
+    "rescue": false,
+    "hz": 120,
+    "count": 40,
+    "wins": 39,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 79.45,
+      "hp": 14,
+      "chains": 1,
+      "reads": 0
+    },
+    "meanSeconds": 81.05,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 79.45,
+        "hp": 14,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 2,
+        "won": true,
+        "t": 91.97,
+        "hp": 9,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 3,
+        "won": true,
+        "t": 86.28,
+        "hp": 12,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 4,
+        "won": true,
+        "t": 82.38,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 5,
+        "won": false,
+        "t": 84.47,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 6,
+        "won": true,
+        "t": 86.48,
+        "hp": 13,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 79.45,
+        "hp": 14,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 78.38,
+        "hp": 13,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 9,
+        "won": true,
+        "t": 70.72,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": true,
+        "t": 71.85,
+        "hp": 5,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 11,
+        "won": true,
+        "t": 94.17,
+        "hp": 9,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 12,
+        "won": true,
+        "t": 80.78,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 13,
+        "won": true,
+        "t": 84.18,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 14,
+        "won": true,
+        "t": 84.28,
+        "hp": 10,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 15,
+        "won": true,
+        "t": 87.62,
+        "hp": 1,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 90.03,
+        "hp": 13,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 17,
+        "won": true,
+        "t": 83.84,
+        "hp": 9,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 18,
+        "won": true,
+        "t": 83.97,
+        "hp": 5,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 19,
+        "won": true,
+        "t": 71.66,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": true,
+        "t": 81.65,
+        "hp": 6,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 84.28,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 22,
+        "won": true,
+        "t": 80.09,
+        "hp": 8,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 23,
+        "won": true,
+        "t": 83.48,
+        "hp": 12,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 24,
+        "won": true,
+        "t": 79.69,
+        "hp": 8,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 25,
+        "won": true,
+        "t": 70.72,
+        "hp": 11,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 26,
+        "won": true,
+        "t": 81.65,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 27,
+        "won": true,
+        "t": 85.94,
+        "hp": 12,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 28,
+        "won": true,
+        "t": 71.66,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 86.98,
+        "hp": 14,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 30,
+        "won": true,
+        "t": 83.73,
+        "hp": 8,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": true,
+        "t": 83.87,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 32,
+        "won": true,
+        "t": 72.59,
+        "hp": 6,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 33,
+        "won": true,
+        "t": 83.54,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 34,
+        "won": true,
+        "t": 89.22,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 35,
+        "won": true,
+        "t": 71.66,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 36,
+        "won": true,
+        "t": 84.32,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 37,
+        "won": true,
+        "t": 72.59,
+        "hp": 5,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 38,
+        "won": true,
+        "t": 70.93,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 39,
+        "won": true,
+        "t": 80.56,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 40,
+        "won": true,
+        "t": 70.93,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      }
+    ]
+  },
+  {
+    "difficulty": 0,
+    "rescue": true,
+    "hz": 120,
+    "count": 40,
+    "wins": 40,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 79.68,
+      "hp": 15,
+      "chains": 1,
+      "reads": 0
+    },
+    "meanSeconds": 84.87,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 79.68,
+        "hp": 15,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 2,
+        "won": true,
+        "t": 92.56,
+        "hp": 10,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 3,
+        "won": true,
+        "t": 89.36,
+        "hp": 13,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 4,
+        "won": true,
+        "t": 88.15,
+        "hp": 10,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 5,
+        "won": true,
+        "t": 85.4,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 6,
+        "won": true,
+        "t": 88.78,
+        "hp": 14,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 79.68,
+        "hp": 15,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 78.38,
+        "hp": 14,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 9,
+        "won": true,
+        "t": 78.35,
+        "hp": 13,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": true,
+        "t": 80.55,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 11,
+        "won": true,
+        "t": 94.56,
+        "hp": 12,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 12,
+        "won": true,
+        "t": 82.97,
+        "hp": 12,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 13,
+        "won": true,
+        "t": 89.14,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 14,
+        "won": true,
+        "t": 84.28,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 15,
+        "won": true,
+        "t": 91.98,
+        "hp": 3,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 90.03,
+        "hp": 13,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 17,
+        "won": true,
+        "t": 87.83,
+        "hp": 14,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 18,
+        "won": true,
+        "t": 81.75,
+        "hp": 5,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 19,
+        "won": true,
+        "t": 78.53,
+        "hp": 10,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": true,
+        "t": 78.56,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 84.28,
+        "hp": 6,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 22,
+        "won": true,
+        "t": 89.18,
+        "hp": 14,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 23,
+        "won": true,
+        "t": 87.44,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 24,
+        "won": true,
+        "t": 88.53,
+        "hp": 12,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 25,
+        "won": true,
+        "t": 88.05,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 26,
+        "won": true,
+        "t": 78.56,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 27,
+        "won": true,
+        "t": 89.2,
+        "hp": 13,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 28,
+        "won": true,
+        "t": 78.53,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 88.78,
+        "hp": 14,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 30,
+        "won": true,
+        "t": 94.52,
+        "hp": 13,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": true,
+        "t": 91.07,
+        "hp": 9,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 32,
+        "won": true,
+        "t": 76.54,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 33,
+        "won": true,
+        "t": 87.83,
+        "hp": 14,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 34,
+        "won": true,
+        "t": 91.83,
+        "hp": 10,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 35,
+        "won": true,
+        "t": 78.53,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 36,
+        "won": true,
+        "t": 92.85,
+        "hp": 5,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 37,
+        "won": true,
+        "t": 76.54,
+        "hp": 5,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 38,
+        "won": true,
+        "t": 70.93,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 39,
+        "won": true,
+        "t": 90.09,
+        "hp": 11,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 40,
+        "won": true,
+        "t": 70.93,
+        "hp": 9,
+        "chains": 1,
+        "reads": 1
+      }
+    ]
+  },
+  {
+    "difficulty": 1,
+    "rescue": false,
+    "hz": 120,
+    "count": 40,
+    "wins": 37,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 82.53,
+      "hp": 5,
+      "chains": 1,
+      "reads": 0
+    },
+    "meanSeconds": 85.57,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 82.53,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 2,
+        "won": true,
+        "t": 85.47,
+        "hp": 4,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 3,
+        "won": true,
+        "t": 85.15,
+        "hp": 5,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 4,
+        "won": true,
+        "t": 76.03,
+        "hp": 6,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 5,
+        "won": true,
+        "t": 96.12,
+        "hp": 1,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 6,
+        "won": false,
+        "t": 79.43,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 87.43,
+        "hp": 7,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 85.77,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 9,
+        "won": true,
+        "t": 90.76,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": true,
+        "t": 88.18,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 11,
+        "won": false,
+        "t": 91.34,
+        "hp": 0,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 12,
+        "won": true,
+        "t": 81.23,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 13,
+        "won": true,
+        "t": 82.73,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 14,
+        "won": true,
+        "t": 75.15,
+        "hp": 9,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 15,
+        "won": true,
+        "t": 92.14,
+        "hp": 5,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 85.37,
+        "hp": 3,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 17,
+        "won": true,
+        "t": 83.31,
+        "hp": 3,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 18,
+        "won": true,
+        "t": 83.72,
+        "hp": 6,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 19,
+        "won": true,
+        "t": 94.89,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": true,
+        "t": 81.18,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 80.19,
+        "hp": 6,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 22,
+        "won": true,
+        "t": 84.94,
+        "hp": 2,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 23,
+        "won": true,
+        "t": 85.05,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 24,
+        "won": true,
+        "t": 79.94,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 25,
+        "won": true,
+        "t": 92.27,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 26,
+        "won": true,
+        "t": 78.78,
+        "hp": 7,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 27,
+        "won": false,
+        "t": 88.05,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 28,
+        "won": true,
+        "t": 84.53,
+        "hp": 9,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 91.75,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 30,
+        "won": true,
+        "t": 82.07,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": true,
+        "t": 86.29,
+        "hp": 5,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 32,
+        "won": true,
+        "t": 89.41,
+        "hp": 2,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 33,
+        "won": true,
+        "t": 79.95,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 34,
+        "won": true,
+        "t": 91.01,
+        "hp": 3,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 35,
+        "won": true,
+        "t": 89.13,
+        "hp": 3,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 36,
+        "won": true,
+        "t": 87.29,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 37,
+        "won": true,
+        "t": 92.74,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 38,
+        "won": true,
+        "t": 83.18,
+        "hp": 10,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 39,
+        "won": true,
+        "t": 79.91,
+        "hp": 7,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 40,
+        "won": true,
+        "t": 88.38,
+        "hp": 7,
+        "chains": 2,
+        "reads": 0
+      }
+    ]
+  },
+  {
+    "difficulty": 1,
+    "rescue": true,
+    "hz": 120,
+    "count": 40,
+    "wins": 40,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 85.03,
+      "hp": 5,
+      "chains": 1,
+      "reads": 0
+    },
+    "meanSeconds": 87.01,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 85.03,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 2,
+        "won": true,
+        "t": 91.76,
+        "hp": 9,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 3,
+        "won": true,
+        "t": 92.04,
+        "hp": 6,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 4,
+        "won": true,
+        "t": 89.77,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 5,
+        "won": true,
+        "t": 96.12,
+        "hp": 2,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 6,
+        "won": true,
+        "t": 87.18,
+        "hp": 1,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 87.88,
+        "hp": 7,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 85.77,
+        "hp": 6,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 9,
+        "won": true,
+        "t": 92.44,
+        "hp": 6,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": true,
+        "t": 89.7,
+        "hp": 6,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 11,
+        "won": true,
+        "t": 85.73,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 12,
+        "won": true,
+        "t": 82.83,
+        "hp": 7,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 13,
+        "won": true,
+        "t": 89.09,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 14,
+        "won": true,
+        "t": 74.87,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 15,
+        "won": true,
+        "t": 89.33,
+        "hp": 8,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 85.88,
+        "hp": 5,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 17,
+        "won": true,
+        "t": 90.13,
+        "hp": 5,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 18,
+        "won": true,
+        "t": 84.96,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 19,
+        "won": true,
+        "t": 94.89,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": true,
+        "t": 80.6,
+        "hp": 7,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 80.19,
+        "hp": 8,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 22,
+        "won": true,
+        "t": 84.94,
+        "hp": 3,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 23,
+        "won": true,
+        "t": 91.67,
+        "hp": 3,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 24,
+        "won": true,
+        "t": 81.02,
+        "hp": 5,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 25,
+        "won": true,
+        "t": 90.67,
+        "hp": 7,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 26,
+        "won": true,
+        "t": 76.56,
+        "hp": 11,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 27,
+        "won": true,
+        "t": 89.25,
+        "hp": 2,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 28,
+        "won": true,
+        "t": 85.77,
+        "hp": 10,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 100.78,
+        "hp": 4,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 30,
+        "won": true,
+        "t": 82.07,
+        "hp": 7,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": true,
+        "t": 86.38,
+        "hp": 6,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 32,
+        "won": true,
+        "t": 91.96,
+        "hp": 2,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 33,
+        "won": true,
+        "t": 81.03,
+        "hp": 5,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 34,
+        "won": true,
+        "t": 94.48,
+        "hp": 4,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 35,
+        "won": true,
+        "t": 85.45,
+        "hp": 4,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 36,
+        "won": true,
+        "t": 85.43,
+        "hp": 1,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 37,
+        "won": true,
+        "t": 86.08,
+        "hp": 3,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 38,
+        "won": true,
+        "t": 85.63,
+        "hp": 11,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 39,
+        "won": true,
+        "t": 76.42,
+        "hp": 9,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 40,
+        "won": true,
+        "t": 88.58,
+        "hp": 8,
+        "chains": 2,
+        "reads": 0
+      }
+    ]
+  },
+  {
+    "difficulty": 2,
+    "rescue": false,
+    "hz": 120,
+    "count": 40,
+    "wins": 9,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 87.05,
+      "hp": 1,
+      "chains": 2,
+      "reads": 0
+    },
+    "meanSeconds": 67.91,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 87.05,
+        "hp": 1,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 2,
+        "won": false,
+        "t": 50.29,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 3,
+        "won": false,
+        "t": 83.33,
+        "hp": 0,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 4,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 5,
+        "won": false,
+        "t": 72.08,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 6,
+        "won": true,
+        "t": 84.99,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 78.5,
+        "hp": 2,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 88.19,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 9,
+        "won": false,
+        "t": 77.02,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": true,
+        "t": 86.97,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 11,
+        "won": false,
+        "t": 61.67,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 12,
+        "won": false,
+        "t": 82.61,
+        "hp": 0,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 13,
+        "won": false,
+        "t": 54.31,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 14,
+        "won": false,
+        "t": 80.6,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 15,
+        "won": false,
+        "t": 67.49,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 87.13,
+        "hp": 1,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 17,
+        "won": false,
+        "t": 50.62,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 18,
+        "won": false,
+        "t": 53.43,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 19,
+        "won": false,
+        "t": 61.77,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 88.38,
+        "hp": 2,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 22,
+        "won": false,
+        "t": 57.13,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 23,
+        "won": false,
+        "t": 83.1,
+        "hp": 0,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 24,
+        "won": false,
+        "t": 68.68,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 25,
+        "won": false,
+        "t": 86.49,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 26,
+        "won": false,
+        "t": 54.15,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 27,
+        "won": true,
+        "t": 92.48,
+        "hp": 3,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 28,
+        "won": false,
+        "t": 62.05,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 79.27,
+        "hp": 5,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 30,
+        "won": false,
+        "t": 47.44,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": false,
+        "t": 48.33,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 32,
+        "won": false,
+        "t": 82.09,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 33,
+        "won": false,
+        "t": 68.68,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 34,
+        "won": false,
+        "t": 54.33,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 35,
+        "won": false,
+        "t": 56.36,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 36,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 37,
+        "won": false,
+        "t": 76.41,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 38,
+        "won": false,
+        "t": 59.41,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 39,
+        "won": false,
+        "t": 58.49,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 40,
+        "won": false,
+        "t": 77.18,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      }
+    ]
+  },
+  {
+    "difficulty": 2,
+    "rescue": true,
+    "hz": 120,
+    "count": 40,
+    "wins": 15,
+    "first": {
+      "seed": 1,
+      "won": true,
+      "t": 89.57,
+      "hp": 2,
+      "chains": 2,
+      "reads": 1
+    },
+    "meanSeconds": 71.44,
+    "runs": [
+      {
+        "seed": 1,
+        "won": true,
+        "t": 89.57,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 2,
+        "won": false,
+        "t": 50.29,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 3,
+        "won": false,
+        "t": 75.03,
+        "hp": 0,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 4,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 5,
+        "won": true,
+        "t": 90.61,
+        "hp": 1,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 6,
+        "won": true,
+        "t": 91.92,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 7,
+        "won": true,
+        "t": 87.3,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 8,
+        "won": true,
+        "t": 89.28,
+        "hp": 4,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 9,
+        "won": false,
+        "t": 83.75,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 10,
+        "won": false,
+        "t": 78.53,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 11,
+        "won": false,
+        "t": 74.44,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 12,
+        "won": true,
+        "t": 89.89,
+        "hp": 2,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 13,
+        "won": false,
+        "t": 54.31,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 14,
+        "won": true,
+        "t": 91.29,
+        "hp": 1,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 15,
+        "won": true,
+        "t": 87.72,
+        "hp": 3,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 16,
+        "won": true,
+        "t": 88.23,
+        "hp": 3,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 17,
+        "won": false,
+        "t": 50.62,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 18,
+        "won": false,
+        "t": 53.43,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 19,
+        "won": false,
+        "t": 63.37,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 20,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 21,
+        "won": true,
+        "t": 88.44,
+        "hp": 1,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 22,
+        "won": false,
+        "t": 59.36,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 23,
+        "won": true,
+        "t": 86.29,
+        "hp": 3,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 24,
+        "won": false,
+        "t": 69.87,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 25,
+        "won": true,
+        "t": 90.97,
+        "hp": 6,
+        "chains": 3,
+        "reads": 1
+      },
+      {
+        "seed": 26,
+        "won": false,
+        "t": 54.15,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 27,
+        "won": false,
+        "t": 85.13,
+        "hp": 0,
+        "chains": 1,
+        "reads": 0
+      },
+      {
+        "seed": 28,
+        "won": false,
+        "t": 76.82,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 29,
+        "won": true,
+        "t": 87.48,
+        "hp": 6,
+        "chains": 2,
+        "reads": 0
+      },
+      {
+        "seed": 30,
+        "won": false,
+        "t": 47.44,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 31,
+        "won": false,
+        "t": 48.33,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 32,
+        "won": true,
+        "t": 85,
+        "hp": 1,
+        "chains": 2,
+        "reads": 1
+      },
+      {
+        "seed": 33,
+        "won": false,
+        "t": 69.88,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 34,
+        "won": false,
+        "t": 54.33,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 35,
+        "won": false,
+        "t": 56.36,
+        "hp": 0,
+        "chains": 0,
+        "reads": 1
+      },
+      {
+        "seed": 36,
+        "won": false,
+        "t": 35.95,
+        "hp": 0,
+        "chains": 0,
+        "reads": 0
+      },
+      {
+        "seed": 37,
+        "won": true,
+        "t": 90.72,
+        "hp": 1,
+        "chains": 2,
+        "reads": 2
+      },
+      {
+        "seed": 38,
+        "won": false,
+        "t": 60.37,
+        "hp": 0,
+        "chains": 1,
+        "reads": 1
+      },
+      {
+        "seed": 39,
+        "won": false,
+        "t": 68.13,
+        "hp": 0,
+        "chains": 1,
+        "reads": 2
+      },
+      {
+        "seed": 40,
+        "won": false,
+        "t": 80.94,
+        "hp": 0,
+        "chains": 2,
+        "reads": 1
+      }
+    ]
+  }
+]

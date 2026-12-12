@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#060e17">
+<title>权限争夺战 · ROOT OVERRIDE</title>
+<link rel="icon" href="public/mark.svg">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+ <div class="art"></div><div class="film"></div>
+ <section id="menu">
+  <canvas id="embers"></canvas>
+  <header class="mast">
+   <div class="controls"><button data-act="sound" title="切换声音 (M)" aria-label="切换声音"></button><button data-act="full" data-icon="full" title="切换全屏" aria-label="切换全屏"></button></div>
+  </header>
+  <div class="intro">
+   <div class="heading">
+    <h1><img src="public/logotype.png" alt="权限争夺战"></h1>
+    <div class="name"><i></i>ROOT OVERRIDE<i></i></div>
+   </div>
+   <nav id="actions">
+    <button data-act="start" class="active">开始入侵</button>
+    <button data-act="help">作战手册</button>
+    <button data-act="records">入侵记录</button>
+    <button data-act="settings">系统设置</button>
+   </nav>
+  </div>
+  <footer class="menu-foot"><div class="system"><i></i><span id="network">本机在线</span></div><div class="build"><span>↑ ↓</span> 选择　 <span>Enter</span> 确认</div></footer>
+ </section>
+ <section id="game" hidden>
+  <div class="console">
+   <div class="hud">
+    <div class="phase"><span id="stage"></span><strong id="timer">00:00</strong></div>
+    <div class="life right">
+     <div class="ident"><b>零号监视者</b><strong id="bossNum"></strong></div>
+     <div class="rail"><div class="health"><i id="bossHp"></i></div></div>
+     <span id="seal"></span>
+    </div>
+    <button id="link" data-act="link" title="编写副条款 (Q)" hidden><kbd>Q</kbd><span><b id="condition"></b><small id="window"></small></span></button>
+    <button class="pause" data-act="pause" data-icon="pause" title="暂停 (Esc)" aria-label="暂停"></button>
+   </div>
+   <div class="field"><canvas id="arena" width="1120" height="630" aria-label="内核战场"></canvas>
+    <div id="toast"></div>
+    <div class="touch" id="touch"><div id="pad"><i></i></div><button data-act="dash" data-icon="dash" aria-label="冲刺"></button></div>
+   </div>
+   <div class="deck">
+    <div class="life left">
+     <div class="portrait"><i></i></div>
+     <div class="ident"><strong id="hp"></strong><span class="resource"><span data-icon="key"></span><span id="keys"></span></span></div>
+     <div class="health" id="playerHp"></div>
+    </div>
+    <div class="brief">
+     <div id="source"></div><div class="rule" id="code"></div>
+     <div id="reason"></div>
+    </div>
+    <div class="hotkeys">
+     <button data-act="pin" class="skill" id="pin" title="锁定条款"><span data-icon="pin"></span><kbd>F</kbd><em>锁定</em></button>
+     <button data-act="dash" class="skill" id="dash" title="冲刺"><span data-icon="swift"></span><kbd>Space</kbd><em>冲刺</em><i></i></button>
+     <button data-act="edit" class="skill" id="edit" title="改写规则"><span data-icon="write"></span><kbd>E</kbd><em>改写</em></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <div id="overlay" hidden><div id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title"></div></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body></html>

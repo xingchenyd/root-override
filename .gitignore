@@ -1,0 +1,15 @@
+node_modules/
+dist/
+evidence/
+brain/runtime/
+brain/*.gguf
+brain/*.zip
+brain/*.log
+*.log
+*.tmp
+release/
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

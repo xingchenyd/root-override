@@ -1,0 +1,62 @@
+{
+  "won": true,
+  "plans": [
+    {
+      "plan": {
+        "trigger": "bar",
+        "effect": "burn",
+        "tactic": "track"
+      },
+      "ms": 920
+    },
+    {
+      "plan": {
+        "trigger": "still",
+        "effect": "slow",
+        "tactic": "track"
+      },
+      "ms": 886
+    },
+    {
+      "plan": {
+        "trigger": "trace",
+        "effect": "slow",
+        "tactic": "track"
+      },
+      "ms": 1077
+    },
+    {
+      "plan": {
+        "trigger": "edge",
+        "effect": "burn",
+        "tactic": "fan"
+      },
+      "ms": 870
+    },
+    {
+      "plan": {
+        "trigger": "trace",
+        "effect": "burn",
+        "tactic": "nova"
+      },
+      "ms": 853
+    },
+    {
+      "plan": {
+        "trigger": "dash",
+        "effect": "bolt",
+        "tactic": "nova"
+      },
+      "ms": 1044
+    },
+    {
+      "plan": {
+        "trigger": "bar",
+        "effect": "burn",
+        "tactic": "track"
+      },
+      "ms": 878
+    }
+  ],
+  "errors": []
+}

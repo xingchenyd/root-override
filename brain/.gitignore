@@ -1,0 +1,5 @@
+runtime/
+*.gguf
+*.part
+*.zip
+*.log
