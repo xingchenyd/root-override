@@ -2,7 +2,11 @@
 
 ## 失控之城 · 末班列车
 
-本分支新增独立的 [失控之城](city/README.md)。玩家和零号争夺同一具身体和一个管理员席位。你亲手接走的冲刺键，下一次换位后也会影响你自己。使用 `npm ci`、`npm run city:build`、`npm run city`，访问 http://127.0.0.1:4191/ 。通过 `npm run city:test` 检查核心逻辑。
+[**在线游玩《失控之城》**](https://xingchenyd.github.io/root-override/city/)　·　[下载 Windows 模型版与离线网页](https://github.com/xingchenyd/root-override/releases/tag/lost-city-v1.0.0)　·　[操作说明](city/README.md)　·　[实机战报](city/checks/README.md)
+
+让末班列车在最后的分岔口驶向自由港，你就赢了。你和零号共用一具身体。你抢到城市管理权的瞬间，零号就会接管地面上的角色，沿用你改过的按键和设备接线。
+
+推荐桌面键鼠。网页版由浏览器内的策略程序控制零号，Windows 完整包另含本机 Qwen 1.5B。源码运行时依次执行 `npm ci`、`npm run city:build`、`npm run city`，访问 http://127.0.0.1:4191/ 。通过 `npm run city:test` 检查核心逻辑。
 
 ![末班列车的管理视角](city/checks/images/control.jpg)
 

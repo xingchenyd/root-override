@@ -25,6 +25,7 @@ npm test
 npm run city:test
 node city/checks/duels.mjs
 node city/checks/play.mjs --file
+node city/checks/play.mjs --pages
 node city/checks/play.mjs
 ```
 

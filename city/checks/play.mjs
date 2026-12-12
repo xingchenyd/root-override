@@ -3,7 +3,9 @@ import assert from 'node:assert/strict'
 import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {mkdir,readFile,writeFile} from 'node:fs/promises'
-const file=process.argv.includes('--file'),tag='evidence/'+(file?'web':'brain')+'-city'
+const file=process.argv.includes('--file'),pages=process.argv.includes('--pages')
+const tag='evidence/'+(pages?'pages':file?'web':'brain')+'-city'
+const url=pages?'https://xingchenyd.github.io/root-override/city/':file?pathToFileURL(resolve('city/dist/index.html')).href:'http://127.0.0.1:4191/'
 const browser=await chromium.launch({executablePath:process.env.EDGE||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true})
 await mkdir('evidence',{recursive:true})
 const page=await browser.newPage({viewport:{width:1280,height:720}})
@@ -14,7 +16,8 @@ const snap=async name=>page.screenshot({path:tag+'-'+name+'.jpg',quality:92})
 const act=n=>page.locator('[data-act="'+n+'"]:visible').first().click({timeout:4000})
 const wait=ms=>page.waitForTimeout(ms)
 try{
-await page.goto(file?pathToFileURL(resolve('city/dist/index.html')).href:'http://127.0.0.1:4191/',{waitUntil:'networkidle'})
+const response=await page.goto(url,{waitUntil:'networkidle',timeout:60000})
+if(pages)assert.equal(response.status(),200)
 await act('start');await page.keyboard.press('Escape');await act('back')
 await page.keyboard.down('d')
 await page.waitForFunction(()=>document.querySelector('#tipTitle').innerText.includes('截获管理权'),null,{timeout:10000})
@@ -86,7 +89,7 @@ const report=JSON.parse(await readFile(tag+'-run.json','utf8'))
 console.log(report.ending,report.stats,report.swaps,plans.length,'model requests')
 assert.ok(report.swaps>=2);assert.ok(report.stats.echoes>=1)
 assert.equal(report.districts.length,2)
-assert.ok(file?plans.length===0:report.stats.models>=1)
+assert.ok(file||pages?plans.length===0:report.stats.models>=1)
 await act('back');await act('menu');await page.reload({waitUntil:'networkidle'});await act('log');await act('record')
 await snap('report')
 assert.equal(await page.locator('#panel h2').innerText(),'零号的行动记录')
