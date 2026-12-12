@@ -8,7 +8,11 @@
     "build": "node tools/build.mjs",
     "start": "node server.mjs",
     "test": "node --test tests/*.test.js",
-    "verify": "node tools/verify.mjs"
+    "verify": "node tools/verify.mjs",
+    "city": "node city/server.mjs",
+    "city:build": "node city/build.mjs",
+    "city:test": "node --test city/checks/*.test.js",
+    "city:verify": "node city/checks/play.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

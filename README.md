@@ -1,5 +1,13 @@
 # 权限争夺战　·　ROOT OVERRIDE
 
+## 失控之城 · 末班列车
+
+本分支新增独立的 [失控之城](city/README.md)。玩家和零号争夺同一具身体和一个管理员席位。你亲手接走的冲刺键，下一次换位后也会影响你自己。使用 `npm ci`、`npm run city:build`、`npm run city`，访问 http://127.0.0.1:4191/ 。通过 `npm run city:test` 检查核心逻辑。
+
+![末班列车的管理视角](city/checks/images/control.jpg)
+
+## 原版 · v1.1.0
+
 [**浏览器直接开玩**](https://xingchenyd.github.io/root-override/)　·　[**下载 v1.1.0**](https://github.com/xingchenyd/root-override/releases/tag/v1.1.0)　·　[实机战报与测试](docs/validation.md)
 
 ![主菜单与零号监视者](docs/images/menu.jpg)

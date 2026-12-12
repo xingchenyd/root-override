@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061020"><title>失控之城 · 权限争夺战 | ROOT OVERRIDE</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="art/key.png" as="image">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="app">
+ <section id="home">
+  <div class="art"></div><canvas id="weather" width="1600" height="900"></canvas>
+  <header class="mast"><svg viewBox="0 0 59 42"><path d="M1 20 22 4H36L15 21l12 9 18-14-6-5 6-5 13 14-23 18H22z" fill="currentColor"/></svg><span>权限争夺战</span><i></i>ROOT OVERRIDE</header>
+  <div class="titleblock">
+    <div class="over"><em></em> LAST TRAIN <i></i> 末班列车</div>
+    <h1 data-text="失控之城">失控之城</h1>
+    <div class="sub">L O S T　 C I T Y <b>//////</b></div>
+  </div>
+  <nav id="actions" aria-label="主菜单">
+   <button data-act="start"><span>进入城市</span><small>ENTER CITY</small></button>
+   <button data-act="how"><span>操作指引</span><small>FIELD GUIDE</small></button>
+   <button data-act="log"><span>交接记录</span><small>ARCHIVE</small></button>
+   <button data-act="settings"><span>系统设置</span><small>SETTINGS</small></button>
+  </nav>
+  <footer><span class="online"><i></i><span id="brain">本地规划</span></span><span id="homekeys"><kbd>↑</kbd><kbd>↓</kbd> 选择　<kbd>Enter</kbd> 确认</span></footer>
+ </section>
+ <section id="play" hidden>
+  <canvas id="world" width="1600" height="900" aria-label="末班列车战场"></canvas>
+  <div id="hud">
+   <section id="role"><span id="roleIcon"></span><div><b id="roleText"></b><small id="roleHint"></small></div></section>
+   <div id="map" role="img"><i></i><b></b><span id="dot"></span><span id="fork"></span></div>
+   <section id="journey"><div><span id="trainName">末班车</span><span id="rail"></span><strong id="time"></strong></div><div class="track"><i id="progress"></i></div></section>
+   <section id="radio"><small id="think"></small><span id="zero"></span></section>
+   <div id="note"></div>
+   <div id="tip"><div id="tipId"></div><div><strong id="tipTitle"></strong><span id="tipText"></span></div></div>
+   <div id="helpkeys"></div>
+  </div>
+ </section>
+ <div id="tools">
+  <button data-act="sound" id="sound" aria-label="声音"></button>
+  <button data-act="full" id="full" aria-label="全屏"></button>
+  <button data-act="pause" id="pause" aria-label="暂停" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
+ </div>
+ <section id="overlay" hidden><article id="panel"></article></section>
+ <div id="rotate">请使用横屏和键盘鼠标游玩</div>
+</main>
+<script type="module" src="main.js"></script>
+</body></html>

@@ -26,3 +26,6 @@ jobs:
       - run: npm run build
       - run: node tools/bait-check.mjs
       - run: node launcher.mjs --check
+      - run: npm run city:test
+      - run: npm run city:build
+      - run: node city/launcher.mjs --check

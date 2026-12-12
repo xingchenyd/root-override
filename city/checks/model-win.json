@@ -1,0 +1,918 @@
+{
+  "version": "Lost City",
+  "districts": [
+    {
+      "name": "千代电器街",
+      "route": "free"
+    },
+    {
+      "name": "夜行里",
+      "route": "archive"
+    }
+  ],
+  "date": "2026/12/12 14:04:52",
+  "seed": 1759085314,
+  "t": 65.31666666666472,
+  "route": "free",
+  "stats": {
+    "steals": 1,
+    "towers": 0,
+    "echoes": 1,
+    "turns": 7,
+    "orders": 18,
+    "dashes": 0,
+    "rerouted": 1,
+    "models": 3,
+    "free": 24.924999999999226
+  },
+  "swaps": 7,
+  "history": [
+    {
+      "type": "start",
+      "text": "末班列车已离站",
+      "t": 0
+    },
+    {
+      "type": "stamp",
+      "text": "零号　封闭西闸",
+      "t": 1.067,
+      "x": 620,
+      "y": 758,
+      "who": "ai",
+      "to": "west",
+      "from": null
+    },
+    {
+      "type": "steal",
+      "text": "截获印记  ·  你接管城市",
+      "t": 1.442,
+      "root": "you",
+      "reason": "截获印记"
+    },
+    {
+      "type": "wire",
+      "text": "你　残影板 → 东道岔",
+      "t": 1.633,
+      "x": 1990,
+      "y": 758,
+      "who": "you",
+      "to": "r1",
+      "from": "e1"
+    },
+    {
+      "type": "flip",
+      "text": "自由港  ·  过去的你改写了终点",
+      "t": 3.225,
+      "who": "you",
+      "route": "free",
+      "x": 1990,
+      "y": 750
+    },
+    {
+      "type": "echo",
+      "text": "你的残影板触发东道岔",
+      "t": 3.225,
+      "x": 1990,
+      "y": 770,
+      "who": "you",
+      "from": "e1",
+      "to": "r1"
+    },
+    {
+      "type": "stamp",
+      "text": "你　列车加速",
+      "t": 5.45,
+      "x": 500,
+      "y": 478,
+      "who": "you",
+      "to": "fan",
+      "from": null
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 9.383,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "flip",
+      "text": "归档塔  ·  手动扳道",
+      "t": 10.225,
+      "who": "ai",
+      "route": "archive",
+      "x": 233,
+      "y": 470
+    },
+    {
+      "type": "lose",
+      "text": "签发转轨令  ·  零号接管城市",
+      "t": 10.225,
+      "root": "ai",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "wire",
+      "text": "零号　监视器 → 东闸",
+      "t": 11.892,
+      "x": 1570,
+      "y": 758,
+      "who": "ai",
+      "to": "east",
+      "from": "cam"
+    },
+    {
+      "type": "echo",
+      "text": "你的监视器触发东闸",
+      "t": 13.6,
+      "x": 1570,
+      "y": 770,
+      "who": "you",
+      "from": "cam",
+      "to": "east"
+    },
+    {
+      "type": "stamp",
+      "text": "零号　列车加速",
+      "t": 16.35,
+      "x": 500,
+      "y": 478,
+      "who": "ai",
+      "to": "fan",
+      "from": null
+    },
+    {
+      "type": "flip",
+      "text": "自由港  ·  手动扳道",
+      "t": 17.983,
+      "who": "you",
+      "route": "free",
+      "x": 1990,
+      "y": 750
+    },
+    {
+      "type": "steal",
+      "text": "签发转轨令  ·  你接管城市",
+      "t": 17.983,
+      "root": "you",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 18.233,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "district",
+      "text": "千代电器街的记忆已送出　·　换至东道岔",
+      "t": 20.975,
+      "route": "free"
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 22.283,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "flip",
+      "text": "归档塔  ·  手动扳道",
+      "t": 24.992,
+      "who": "ai",
+      "route": "archive",
+      "x": 1990,
+      "y": 750
+    },
+    {
+      "type": "lose",
+      "text": "签发转轨令  ·  零号接管城市",
+      "t": 24.992,
+      "root": "ai",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "stamp",
+      "text": "零号　封闭西闸",
+      "t": 26.658,
+      "x": 620,
+      "y": 758,
+      "who": "ai",
+      "to": "west",
+      "from": null
+    },
+    {
+      "type": "stamp",
+      "text": "零号　列车加速",
+      "t": 31.117,
+      "x": 500,
+      "y": 478,
+      "who": "ai",
+      "to": "fan",
+      "from": null
+    },
+    {
+      "type": "flip",
+      "text": "自由港  ·  手动扳道",
+      "t": 32.583,
+      "who": "you",
+      "route": "free",
+      "x": 233,
+      "y": 470
+    },
+    {
+      "type": "steal",
+      "text": "签发转轨令  ·  你接管城市",
+      "t": 32.583,
+      "root": "you",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 32.808,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "reroute",
+      "text": "零号的冲刺 → 东闸",
+      "t": 36.592,
+      "who": "ai",
+      "to": "east",
+      "by": "you",
+      "x": 1570,
+      "y": 775,
+      "ok": true
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 36.967,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "flip",
+      "text": "归档塔  ·  手动扳道",
+      "t": 40.767,
+      "who": "ai",
+      "route": "archive",
+      "x": 1990,
+      "y": 750
+    },
+    {
+      "type": "lose",
+      "text": "签发转轨令  ·  零号接管城市",
+      "t": 40.767,
+      "root": "ai",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "stamp",
+      "text": "零号　封闭东闸",
+      "t": 42.433,
+      "x": 1570,
+      "y": 758,
+      "who": "ai",
+      "to": "east",
+      "from": null
+    },
+    {
+      "type": "district",
+      "text": "夜行里的记忆已封存　·　换至东道岔",
+      "t": 44.708,
+      "route": "archive"
+    },
+    {
+      "type": "stamp",
+      "text": "零号　列车加速",
+      "t": 46.892,
+      "x": 500,
+      "y": 478,
+      "who": "ai",
+      "to": "fan",
+      "from": null
+    },
+    {
+      "type": "stamp",
+      "text": "零号　封闭东闸",
+      "t": 51.35,
+      "x": 1570,
+      "y": 758,
+      "who": "ai",
+      "to": "east",
+      "from": null
+    },
+    {
+      "type": "stamp",
+      "text": "零号　封闭东闸",
+      "t": 55.808,
+      "x": 1570,
+      "y": 758,
+      "who": "ai",
+      "to": "east",
+      "from": null
+    },
+    {
+      "type": "stamp",
+      "text": "零号　列车加速",
+      "t": 60.267,
+      "x": 500,
+      "y": 478,
+      "who": "ai",
+      "to": "fan",
+      "from": null
+    },
+    {
+      "type": "flip",
+      "text": "自由港  ·  手动扳道",
+      "t": 62.583,
+      "who": "you",
+      "route": "free",
+      "x": 1990,
+      "y": 750
+    },
+    {
+      "type": "steal",
+      "text": "签发转轨令  ·  你接管城市",
+      "t": 62.583,
+      "root": "you",
+      "reason": "签发转轨令"
+    },
+    {
+      "type": "wire",
+      "text": "你　空格键 → 东闸",
+      "t": 62.85,
+      "x": 1570,
+      "y": 758,
+      "who": "you",
+      "to": "east",
+      "from": "space"
+    },
+    {
+      "type": "arrival",
+      "text": "自由港  ·  列车通过分岔口",
+      "t": 65.317,
+      "route": "free"
+    }
+  ],
+  "plans": [
+    {
+      "t": 1.07,
+      "role": "root",
+      "move": "gate",
+      "target": "west",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 89,
+        "distance": 1536,
+        "route": "archive",
+        "steals": 0,
+        "echoes": 0,
+        "wire": "none",
+        "choices": [
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 2.68,
+      "role": "street",
+      "move": "decoy",
+      "target": "tower",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "等待转轨窗口，诱导管理员签发",
+      "input": {
+        "role": "street",
+        "seconds": 87,
+        "distance": 1474,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 0,
+        "wire": "echo:relay",
+        "choices": [
+          "decoy"
+        ]
+      }
+    },
+    {
+      "t": 4.53,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": "fast",
+      "source": "Qwen",
+      "ms": 1058,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 87,
+        "distance": 529,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "relay",
+          "decoy"
+        ]
+      }
+    },
+    {
+      "t": 6.38,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": "fast",
+      "source": "Qwen",
+      "ms": 810,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 85,
+        "distance": 779,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "relay",
+          "decoy"
+        ]
+      }
+    },
+    {
+      "t": 8.23,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 79,
+        "distance": 21,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "relay"
+        ]
+      }
+    },
+    {
+      "t": 10.09,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": "fast",
+      "source": "本地执行",
+      "ms": 866,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 81,
+        "distance": 21,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "relay"
+        ]
+      }
+    },
+    {
+      "t": 11.89,
+      "role": "root",
+      "move": "gate",
+      "target": "east",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 73,
+        "distance": 1395,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 16.35,
+      "role": "root",
+      "move": "fast",
+      "target": "fan",
+      "second": null,
+      "source": "Qwen · 续步",
+      "ms": 0,
+      "reason": "缩短对手的翻盘时间",
+      "input": {
+        "role": "root",
+        "seconds": 69,
+        "distance": 378,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "camera:gate",
+        "choices": [
+          "fast"
+        ]
+      }
+    },
+    {
+      "t": 19.22,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 63,
+        "distance": 1943,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay",
+          "steal"
+        ]
+      }
+    },
+    {
+      "t": 20.97,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 60,
+        "distance": 524,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay",
+          "decoy"
+        ]
+      }
+    },
+    {
+      "t": 22.83,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 57,
+        "distance": 22,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay",
+          "steal"
+        ]
+      }
+    },
+    {
+      "t": 24.69,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": "gate",
+      "source": "本地执行",
+      "ms": 1212,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 58,
+        "distance": 258,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay"
+        ]
+      }
+    },
+    {
+      "t": 26.66,
+      "role": "root",
+      "move": "gate",
+      "target": "west",
+      "second": null,
+      "source": "Qwen · 续步",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 53,
+        "distance": 1473,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "fast",
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 31.12,
+      "role": "root",
+      "move": "fast",
+      "target": "fan",
+      "second": "gate",
+      "source": "Qwen",
+      "ms": 2538,
+      "reason": "上次封路被截印，避开原处",
+      "input": {
+        "role": "root",
+        "seconds": 53,
+        "distance": 1543,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "fast",
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 33.82,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 44,
+        "distance": 1955,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay",
+          "decoy"
+        ]
+      }
+    },
+    {
+      "t": 35.68,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 40,
+        "distance": 1264,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay"
+        ]
+      }
+    },
+    {
+      "t": 37.54,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 37,
+        "distance": 671,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay",
+          "steal"
+        ]
+      }
+    },
+    {
+      "t": 39.4,
+      "role": "street",
+      "move": "relay",
+      "target": "r1",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 35,
+        "distance": 302,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "relay"
+        ]
+      }
+    },
+    {
+      "t": 42.43,
+      "role": "root",
+      "move": "gate",
+      "target": "east",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 32,
+        "distance": 1574,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "gate",
+          "fast"
+        ]
+      }
+    },
+    {
+      "t": 46.89,
+      "role": "root",
+      "move": "fast",
+      "target": "fan",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "缩短对手的翻盘时间",
+      "input": {
+        "role": "root",
+        "seconds": 28,
+        "distance": 451,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "key:gate",
+        "choices": [
+          "fast"
+        ]
+      }
+    },
+    {
+      "t": 51.35,
+      "role": "root",
+      "move": "gate",
+      "target": "east",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 20,
+        "distance": 12,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 55.81,
+      "role": "root",
+      "move": "gate",
+      "target": "east",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "封锁通向道岔的直线",
+      "input": {
+        "role": "root",
+        "seconds": 14,
+        "distance": 12,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "gate"
+        ]
+      }
+    },
+    {
+      "t": 60.27,
+      "role": "root",
+      "move": "fast",
+      "target": "fan",
+      "second": null,
+      "source": "本地规划",
+      "ms": 0,
+      "reason": "缩短对手的翻盘时间",
+      "input": {
+        "role": "root",
+        "seconds": 9,
+        "distance": 12,
+        "route": "archive",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "fast"
+        ]
+      }
+    },
+    {
+      "t": 63.82,
+      "role": "street",
+      "move": "relay",
+      "target": "r2",
+      "second": "fast",
+      "source": "本地执行",
+      "ms": 1056,
+      "reason": "当前终点不符，夺回道岔",
+      "input": {
+        "role": "street",
+        "seconds": 5,
+        "distance": 1955,
+        "route": "free",
+        "steals": 1,
+        "echoes": 1,
+        "wire": "none",
+        "choices": [
+          "relay"
+        ]
+      }
+    }
+  ],
+  "ending": "joint"
+}

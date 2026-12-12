@@ -1,0 +1,90 @@
+{
+  "errors": [],
+  "plans": [
+    {
+      "first": "fast",
+      "second": "link",
+      "ms": 889
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1058
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 810
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 866
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 923
+    },
+    {
+      "first": "relay",
+      "second": "gate",
+      "ms": 1559
+    },
+    {
+      "first": "steal",
+      "second": "gate",
+      "ms": 1567
+    },
+    {
+      "first": "relay",
+      "second": "gate",
+      "ms": 1212
+    },
+    {
+      "first": "relay",
+      "second": "gate",
+      "ms": 1343
+    },
+    {
+      "first": "fast",
+      "second": "gate",
+      "ms": 2538
+    },
+    {
+      "first": "decoy",
+      "second": "steal",
+      "ms": 2290
+    },
+    {
+      "first": "decoy",
+      "second": "steal",
+      "ms": 3029
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 2492
+    },
+    {
+      "first": "fast",
+      "second": "gate",
+      "ms": 1138
+    },
+    {
+      "first": "fast",
+      "second": "gate",
+      "ms": 743
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1056
+    },
+    {
+      "first": "relay",
+      "second": "gate",
+      "ms": 1380
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "errors": [],
+  "plans": [
+    {
+      "first": "fast",
+      "second": "gate",
+      "ms": 2006
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1393
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 778
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 779
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 746
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1868
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1751
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 1919
+    },
+    {
+      "first": "relay",
+      "second": "gate",
+      "ms": 2045
+    },
+    {
+      "first": "relay",
+      "second": "fast",
+      "ms": 3037
+    }
+  ]
+}
